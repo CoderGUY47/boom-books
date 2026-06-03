@@ -22,6 +22,7 @@
 
 - [✨ Overview](#-overview)
 - [❌ The Problem & ✅ The Solution](#-the-problem---the-solution)
+- [🚀 Live Link](#-live-link)
 - [💡 Business Value & Analytics](#-business-value--analytics)
 - [🚀 Key Features](#-key-features)
 - [📦 Tech Stack & Architecture](#-tech-stack--architecture)
@@ -53,6 +54,29 @@ Most reading trackers are ugly spreadsheets or locked inside premium subscriptio
 | No visual feedback on reading progress | **Recharts bar/pie charts** visualizing books read per month and genre distribution |
 | Inconvenient filtering requiring manual scrolling | **react-tabs** category filters for instant read/unread/wishlist switching |
 | No notification on completed actions | **react-toastify** alerts for every add, update, and remove action |
+
+---
+
+## 🚀 Live Link
+
+→ [View Boom Books Live Demo](https://boom-book.netlify.app/)
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=880&h=495&auto=format&fit=crop" alt="Boom Books Library Dashboard" width="100%" style="border-radius:8px;aspect-ratio:16/9;object-fit:cover" />
+    </td>
+    <td width="50%">
+      <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=880&h=495&auto=format&fit=crop" alt="Boom Books Analytics Charts" width="100%" style="border-radius:8px;aspect-ratio:16/9;object-fit:cover" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><sub>📚 Personal Book Library Dashboard</sub></td>
+    <td align="center"><sub>📊 Reading Progress & Analytics Charts</sub></td>
+  </tr>
+</table>
 
 ---
 
